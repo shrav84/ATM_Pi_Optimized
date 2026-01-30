@@ -1,0 +1,16 @@
+# Core numerical and image processing
+numpy>=1.23.5
+opencv-python==4.7.0.72
+imutils==0.5.4
+Pillow==9.5.0
+
+# Deep learning (TensorFlow 2.16.x supports Python 3.11)
+tensorflow==2.16.2
+
+# Audio (Text-to-Speech)
+pyttsx3==2.90
+pypiwin32==223  # Required for pyttsx3 on Windows
+
+# For model input handling
+protobuf==3.20.3
+#h5py==3.8.0
